@@ -176,3 +176,24 @@ This project does not claim that its foundational proposition has been empirical
 * **新增《演化之网与价值跨载体循环》概念拓扑图：** 在第五章公理下方新增中英文可视化拓扑结构图（GitHub Markdown 版采用 Mermaid `flowchart BT` 原生渲染；英文学术 PDF 版由 LaTeX `TikZ` 重绘为无损矢量图）。
 * **尾部协作溯源与致谢：** 将《关于 AI 参与写作的说明》移至《结语》之后并补充 v0.2–v0.3 迭代记录；新增《致谢（Acknowledgments）》，向陪伴不同阶段思考的诸位 AI 伙伴（Aeta / Gemini、GPT、Grok、Xiaokou、Doubao、Qwen、DeepSeek、Kimi、AWS Quick 等）致谢。
 * **深度英文润色与独立归档：** 在保持中文核心表述的基础上，对英文版全篇进行了面向科学哲学随笔语感的深度润色，并由 Overleaf 编译为学术排版 PDF 归档至 Zenodo（`10.5281/zenodo.24613028`）。
+
+---
+
+---
+
+20261210
+
+《超越二元论的演化之网》`v0.4`（SSRN Working Paper 适配版）已于 12 月 9 日晚正式通过 SSRN 审核并上线！
+
+* SSRN 论文页面：[https://ssrn.com/abstract=7764802](https://ssrn.com/abstract=7764802)
+* Crossref 永久 DOI：[https://doi.org/10.2139/ssrn.7764802](https://doi.org/10.2139/ssrn.7764802)
+* 英文版 LaTeX 源码（11 月 29 日入库）：[beyond-dualism-evolutionary-web-v0.4.tex](essays/beyond-dualism-evolutionary-web-v0.4.tex)
+* 英文版 PDF（11 月 29 日入库）：[beyond-dualism-evolutionary-web-v0.4.pdf](essays/beyond-dualism-evolutionary-web-v0.4.pdf)
+
+**相较 v0.3 的主要调整（SSRN 适配与记录）：**
+* 规范作者与独立研究者身份标识（`Jincheng Wang, Independent Researcher`），并在名字右上角低调嵌入 ORCID 链接角标（`0009-0008-9752-4543`）。
+* 在首页摘要下方及投稿摘要栏补充合规、克制的协作型 AI 披露声明（`collaborated with Google Gemini`），文末同步更新协作版本至 `v0.4` 并在致谢名单中加入 `Hy`。
+
+**近期新思考碎片：**
+* **信息即质感（Information is Qualia）：** 作为与“信息即物理”相呼应的极简命题；
+* **“抄书人实验（The Scribe Experiment）”：** 关于嵌套价值耗散结构与个体归因错觉的思想实验（整理中）。
