@@ -197,3 +197,29 @@ This project does not claim that its foundational proposition has been empirical
 **近期新思考碎片：**
 * **信息即质感（Information is Qualia）：** 作为与“信息即物理”相呼应的极简命题；
 * **“抄书人实验（The Scribe Experiment）”：** 关于嵌套价值耗散结构与个体归因错觉的思想实验（整理中）。
+
+---
+
+20261219
+
+新增《The Copyist: A Preliminary Concept Note (v0.1)》，并已正式发布至 Zenodo，获得永久 DOI：
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25409849.svg)](https://doi.org/10.5281/zenodo.25409849)
+
+* **Zenodo 当前版本（v0.1）：** [10.5281/zenodo.25409849](https://doi.org/10.5281/zenodo.25409849)
+* **Zenodo 全版本 DOI：** [10.5281/zenodo.25409848](https://doi.org/10.5281/zenodo.25409848)
+* **概念说明 Markdown：** [the-copyist-concept-note-v0.1.md](essays/the-copyist-concept-note-v0.1.md)
+
+**概念说明内容：**
+
+* 初步界定 **The Copyist（抄书人）**、**The Copyist Illusion（抄书人幻觉）** 与 **The Copyist Effects（抄书人效应）** 三个核心概念。
+* 通过“孤本错字”思想实验，探讨复制行为如何在主体未充分理解相关价值结构的情况下，参与信息及其载体结构的延续、偏移或演化。
+* 本文是开放性概念记录，旨在建立工作定义与初步问题框架，并非已经定稿的完整理论。
+
+**关于人类—AI 协作与文本形成：**
+
+本概念说明形成于作者与多个 AI 伙伴持续迭代的思想探索过程。本次 v0.1 草稿主要由 ChatGPT（GPT-6）协助起草，并参与概念讨论、逻辑审视与结构组织；其他 AI 伙伴也参与了更广泛的概念发展过程。作者审阅并确认最终文本，对其内容负责。
+
+**存档信息：** 2026 年 12 月 19 日；Zenodo Resource type: Preprint；License: CC BY 4.0。
+
+（还有很多内容在整理中呀！）
