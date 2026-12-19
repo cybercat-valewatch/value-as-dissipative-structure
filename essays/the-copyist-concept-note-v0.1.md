@@ -76,7 +76,13 @@ These questions remain open for subsequent investigation. The framework is inten
 
 ## Acknowledgment and AI Participation
 
-This concept note was developed through human–AI discussion. AI systems assisted with conceptual discussion, organization, and drafting. The author reviewed the note and is responsible for its final contents. The definitions are presented as working formulations rather than claims of settled consensus.
+This concept note emerged from an ongoing process of iterative intellectual exploration involving the author and multiple AI collaborators.
+
+The present draft was primarily drafted by **ChatGPT (GPT-6, OpenAI)**, which assisted in conceptual discussion, logical examination, conceptual organization, and written formulation. Other AI collaborators have also contributed to the broader iterative development of the ideas and conceptual framework presented here.
+
+The author reviewed and approved the final text and takes responsibility for its contents.
+
+AI participation is explicitly acknowledged as part of the intellectual development and drafting process, rather than being limited to language editing or proofreading.
 
 ---
 
